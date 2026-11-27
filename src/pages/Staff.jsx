@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Eye, Mail, Users } from "lucide-react";
+import { Eye, Users } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 
 const staffMembers = [

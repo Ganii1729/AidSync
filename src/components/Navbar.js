@@ -72,7 +72,7 @@ const Navbar = () => {
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
         {/* Logo */}
-        <a href="#" className="flex items-center group">
+        <a href="#top" className="flex items-center group">
           <BrandMark />
           <span className="ml-2.5 text-lg font-bold text-slate-900 group-hover:text-blue-600 transition duration-300">
             AidSync

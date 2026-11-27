@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Calendar, Check, X, Clock, User, UserCheck } from "lucide-react";
+import { Calendar, Check, X, Clock, UserCheck } from "lucide-react";
 
 const Admissions = () => {
   // 🟢 State for Admissions

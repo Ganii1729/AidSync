@@ -1,5 +1,5 @@
 import React from "react";
-import { Users, ClipboardCheck, Activity, Bell, MessageCircle, BarChart3 } from "lucide-react";
+import { Users, ClipboardCheck, Activity, Bell, BarChart3 } from "lucide-react";
 
 const Dashboard = () => {
   return (
