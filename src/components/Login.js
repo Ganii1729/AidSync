@@ -95,7 +95,15 @@ const Login = () => {
                 required
               />
             </div>
-            <a href="#" className="text-sm text-blue-500 float-right mt-1 hover:underline">Forgot password?</a>
+            <div className="flex justify-end mt-1">
+              <button
+                type="button"
+                onClick={() => setError("Password reset is not available in this demo.")}
+                className="text-sm text-blue-500 hover:underline"
+              >
+                Forgot password?
+              </button>
+            </div>
           </div>
 
           {/* User Role Dropdown */}
